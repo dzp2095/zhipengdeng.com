@@ -54,7 +54,10 @@ permalink: /teaching-service.html
         <span>Since Sep 2025</span>
       </div>
       <span data-label="Research Direction">Clinical signal adaptation</span>
-      <span data-label="First-Author Publications">BeatRhythm-TTA, MICCAI 2026</span>
+      <span data-label="First-Author Publications">
+        MedIR-Agent, AAAI 2027<br>
+        BeatRhythm-TTA, MICCAI 2026
+      </span>
     </div>
   </div>
 </section>
