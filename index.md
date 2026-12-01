@@ -61,7 +61,7 @@ title: Home
   <ul class="news-list">
     <li>
       <time>Nov 2026</time>
-      <p>Our paper “MedIR-Agent: Task-Aware Agentic Medical Image Restoration” was accepted to AAAI 2027.</p>
+      <p>Our paper “MedIR-Agent: Task-Aware Agentic Medical Image Restoration” was accepted to AAAI 2027. Congratulations to Wenhan Jiang and all co-authors!</p>
     </li>
     <li>
       <time>Nov 2026</time>
