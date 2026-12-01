@@ -79,14 +79,6 @@ title: Home
       <time>Apr 2026</time>
       <p>Our paper "FedSemiDG: Domain Generalized Federated Semi-supervised Medical Image Segmentation" was accepted by Medical Image Analysis.</p>
     </li>
-    <li>
-      <time>Mar 2025</time>
-      <p>I passed the final defense of my Ph.D. thesis and graduated from Science Tokyo.</p>
-    </li>
-    <li>
-      <time>Sep 2024</time>
-      <p>Our contributed book chapter on federated learning in modern medical imaging was published.</p>
-    </li>
   </ul>
   <a class="text-link" href="{{ '/news.html' | relative_url }}">More news <span aria-hidden="true">&rarr;</span></a>
 </section>
