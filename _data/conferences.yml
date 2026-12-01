@@ -1,4 +1,10 @@
 main:
+  - title: "MedIR-Agent: Task-Aware Agentic Medical Image Restoration"
+    authors: Wenhan Jiang<sup>*</sup>, <strong>Zhipeng Deng<sup>*</sup></strong>, Jiale Zhou, Zhihua Tian, Yuchen Tu, Yafei Ou, Zhijian Wu, Yefeng Zheng
+    conference_short: AAAI 2027
+    conference: The 41st AAAI Conference on Artificial Intelligence
+    notes: Accepted
+
   - title: "Step-CoT: Stepwise Visual Chain-of-Thought for Medical Visual Question Answering"
     authors: Lin Fan, Yafei Ou, <strong>Zhipeng Deng</strong>, Pengyu Dai, Hou Chongxian, Jiale Yan, Yaqian Li, Kaiwen Long, Xun Gong, Masayuki Ikebe, Yefeng Zheng
     conference_short: CVPR 2026 Findings

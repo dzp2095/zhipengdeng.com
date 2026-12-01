@@ -60,6 +60,14 @@ title: Home
   </div>
   <ul class="news-list">
     <li>
+      <time>Nov 2026</time>
+      <p>Congratulations to Jiale Zhou and all co-authors! Our paper “Deciding Residues in Context: Protein-Internal and Geometric Evidence for Active-Site Prediction” was accepted as a poster to the AI for Sciences track at KDD 2027.</p>
+    </li>
+    <li>
+      <time>Sep 2026</time>
+      <p>Congratulations to Shenghan Chen and all co-authors! Our paper “OFBD: Object-Focused Background Debiasing for Long-Tailed Learning” was accepted to NeurIPS 2026.</p>
+    </li>
+    <li>
       <time>May 2026</time>
       <p>Two papers were accepted to MICCAI 2026: VoxShield and BeatRhythm-TTA.</p>
     </li>
