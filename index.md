@@ -61,6 +61,10 @@ title: Home
   <ul class="news-list">
     <li>
       <time>Nov 2026</time>
+      <p>Our paper “MedIR-Agent: Task-Aware Agentic Medical Image Restoration” was accepted to AAAI 2027.</p>
+    </li>
+    <li>
+      <time>Nov 2026</time>
       <p>Congratulations to Jiale Zhou and all co-authors! Our paper “Deciding Residues in Context: Protein-Internal and Geometric Evidence for Active-Site Prediction” was accepted as a poster to the AI for Sciences track at KDD 2027.</p>
     </li>
     <li>
